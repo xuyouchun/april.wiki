@@ -3,4 +3,6 @@
 
 　　github地址：https://github.com/xuyouchun/april。
 
+　　文档地址：https://github.com/xuyouchun/april/wiki/A-new-language:-April
+
 　　几个主要算法：https://github.com/xuyouchun/april/wiki/Algorithms。

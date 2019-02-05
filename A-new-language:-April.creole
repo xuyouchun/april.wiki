@@ -1,6 +1,6 @@
 　　出于学习的目的，最近在尝试写一种新的语言：April。
 
-　　git地址：https://github.com/xuyouchun/april
+　　github地址：https://github.com/xuyouchun/april
 
 　　这种语言并没有创造一种新的语法，也不打算使用固定的语法，而是提供一个语言框架，提供多种计算机语言协作编程的能力，各种语言能够发挥各自的优点。并提供了一系列的辅助工具，降低编写计算机语言的难度，使一种新的语言很容易添加到该语言框架中。
 
@@ -10,9 +10,16 @@
 
 
 {{{
-    选择一个数组中所有的偶数：
+    // C#: 选择一个数组中所有的偶数：
     int arr = new int[] { 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 };
     var items = from item in arr where item % 2 == 0 select item.
 }}}
-    int arr = new int[] { 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 };
-    var items = from item in arr where item % 2 == 0 select item.
+
+　　同样，在VB.net中，也提供了linq语法：
+{{{
+    ' VB.NET 选择一个数组中所有的偶数：
+    Dim arr() As Integer = { 0, 1, 2, 3, 4, 5, 5, 6, 7, 8, 9}
+    Dim items = From item In arr Where item % 2 == 0 Select item.
+}}}
+
+    

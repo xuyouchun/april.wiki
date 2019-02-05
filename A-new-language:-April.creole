@@ -11,15 +11,19 @@
 
 {{{
     // C#: 选择一个数组中所有的偶数：
-    int arr = new int[] { 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 };
-    var items = from item in arr where item % 2 == 0 select item.
+    int[] arr = new int[] { 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 };
+    var items = from item in arr where item % 2 == 0 select item;
 }}}
 
 　　同样，在VB.net中，也提供了linq语法：
 {{{
     ' VB.NET 选择一个数组中所有的偶数：
-    Dim arr() As Integer = { 0, 1, 2, 3, 4, 5, 5, 6, 7, 8, 9}
-    Dim items = From item In arr Where item % 2 == 0 Select item.
+    Dim arr() As Integer = { 0, 1, 2, 3, 4, 5, 5, 6, 7, 8, 9 }
+    Dim items = From item In arr Where item % 2 == 0 Select item;
 }}}
 
-    
+　　如果把linq独立出来作为一种新的语言，可以嵌入到其它语言中，那么每种语言都具有了linq查询的能力：
+{{{
+    int[] arr = new int[] { 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 }; 
+    var items = `linq: from item in arr where item %2 == 0 select item`;
+}}}

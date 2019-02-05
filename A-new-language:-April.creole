@@ -1,6 +1,7 @@
 　　主要出于学习的目的，最近在尝试写一种新的语言：April。
 
 　　github地址：https://github.com/xuyouchun/april
+　　几个主要的算法：
 
 **概述**
 

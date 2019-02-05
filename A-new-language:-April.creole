@@ -2,7 +2,7 @@
 
 　　github地址：https://github.com/xuyouchun/april。
 
-　　几个主要的算法：https://github.com/xuyouchun/april/wiki/Algorithms。
+　　几个主要算法：https://github.com/xuyouchun/april/wiki/Algorithms。
 
 **概述**
 

@@ -7,7 +7,7 @@
 
 　　文档地址：https://github.com/xuyouchun/april/wiki/A-new-language:-April
 
-　　几个核心算法：https://github.com/xuyouchun/april/wiki/Algorithms
+　　核心算法：https://github.com/xuyouchun/april/wiki/Algorithms
 
 　　源码导读：https://github.com/xuyouchun/april/wiki/Source-guidance
 

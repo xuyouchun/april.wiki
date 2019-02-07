@@ -32,6 +32,10 @@
     123'456'789         // Numeric separator
 }}}
 
+　　源码地址：
+　　https://github.com/xuyouchun/april/blob/master/algorithm/numeric.cpp
+　　https://github.com/xuyouchun/april/blob/master/algorithm/__numeric.h
+
 ----
 
 **语法解析器**

@@ -1,2 +1,308 @@
 
-　　April按模块划分，分为
+　　April源码由若干模块组成，每个模块都有自己的Makefile，这些Makefile都引用根目录下的Makefile.rule，各个模块可以设置其中的几个编译参数。
+
+***编译环境***
+{{{
+   g++ 
+   boost
+}}}
+
+***编译命令***
+{{{
+   # 进入源码目录
+   ./make april
+
+   # 如果添加或删除了文件，或添加删除了#include项，需要先执行：
+   ./make april.distclean
+}}}
+
+***源码目录***
+{{{
+├── Makefile
+├── Makefile.options
+├── Makefile.rule
+├── Project1.apl
+├── README.md
+├── System.apl
+├── algorithm
+│   ├── Makefile
+│   ├── Makefile.dep
+│   ├── __collections.h
+│   ├── __numeric.h
+│   ├── __property.h
+│   ├── __resource.h
+│   ├── __std.h
+│   ├── __string.h
+│   ├── __thread.h
+│   ├── algorithm.cpp
+│   ├── algorithm.o
+│   ├── collections.cpp
+│   ├── collections.o
+│   ├── numeric.cpp
+│   ├── numeric.o
+│   ├── string.cpp
+│   ├── string.o
+│   ├── thread.cpp
+│   └── thread.o
+├── arch
+│   ├── Makefile
+│   └── x86_64
+│       ├── Makefile
+│       ├── Makefile.dep
+│       ├── __types.cpp
+│       ├── __types.h
+│       ├── __types.o
+│       ├── arch.cpp
+│       └── arch.o
+├── bin
+│   └── april
+├── common
+│   ├── Makefile
+│   ├── Makefile.dep
+│   ├── __enum.h
+│   ├── __log.h
+│   ├── __stream.h
+│   ├── __string.h
+│   ├── common.cpp
+│   ├── common.o
+│   ├── log.cpp
+│   └── log.o
+├── core_lib
+│   └── System
+│       ├── Console.cs
+│       ├── System.cs
+│       ├── System.project
+│       └── types.cs
+├── external
+│   └── cmdline
+│       └── cmdline.h
+├── global
+│   ├── Makefile
+│   ├── base.h
+│   └── default
+│       ├── Makefile
+│       ├── Makefile.dep
+│       ├── global.cpp
+│       ├── global.h
+│       └── global.o
+├── include
+│   ├── algorithm.h
+│   ├── arch.h
+│   ├── common.h
+│   ├── config.h
+│   ├── lib.h
+│   ├── modules
+│   │   ├── april.h
+│   │   ├── compile.h
+│   │   ├── core.h
+│   │   ├── exec.h
+│   │   ├── jc.h
+│   │   ├── lang_cs.h
+│   │   ├── lang_lq.h
+│   │   ├── mm.h
+│   │   ├── rt.h
+│   │   └── rtlib.h
+│   └── os.h
+├── lib
+│   ├── Makefile
+│   ├── Makefile.dep
+│   ├── file.cpp
+│   ├── file.o
+│   ├── lib.cpp
+│   └── lib.o
+├── libs
+│   ├── libalgorithm.a
+│   ├── libarch.a
+│   ├── libcommon.a
+│   ├── libcompile.a
+│   ├── libcore.a
+│   ├── libexec.a
+│   ├── libglobal.a
+│   ├── liblang_cs.a
+│   ├── liblang_lq.a
+│   ├── liblib.a
+│   ├── libmm.a
+│   ├── libos.a
+│   ├── librt.a
+│   └── librtlib.a
+├── make
+├── modules
+│   ├── april
+│   │   ├── Makefile
+│   │   ├── __compiler.h
+│   │   ├── __parser.h
+│   │   ├── april.cpp
+│   │   ├── april.o
+│   │   ├── compiler.cpp
+│   │   ├── compiler.o
+│   │   ├── parser.cpp
+│   │   ├── parser.o
+│   │   ├── util.cpp
+│   │   ├── util.h
+│   │   └── util.o
+│   ├── compile
+│   │   ├── Makefile
+│   │   ├── Makefile.dep
+│   │   ├── __analyze_stack.h
+│   │   ├── __analyze_tree.h
+│   │   ├── __analyze_utils.h
+│   │   ├── __ast.h
+│   │   ├── __ast_utils.h
+│   │   ├── __expression.h
+│   │   ├── __helper.h
+│   │   ├── __statements.h
+│   │   ├── __token_reader.h
+│   │   ├── __xilx.h
+│   │   ├── analyze_stack.cpp
+│   │   ├── analyze_stack.o
+│   │   ├── analyze_tree.cpp
+│   │   ├── analyze_tree.o
+│   │   ├── analyze_utils.cpp
+│   │   ├── analyze_utils.o
+│   │   ├── ast.cpp
+│   │   ├── ast.o
+│   │   ├── ast_factory.cpp
+│   │   ├── ast_factory.o
+│   │   ├── ast_utils.cpp
+│   │   ├── ast_utils.o
+│   │   ├── compile.cpp
+│   │   ├── compile.o
+│   │   ├── expression.cpp
+│   │   ├── expression.o
+│   │   ├── statements.cpp
+│   │   ├── statements.o
+│   │   ├── token_reader.cpp
+│   │   ├── token_reader.o
+│   │   ├── utils.cpp
+│   │   ├── utils.h
+│   │   ├── utils.o
+│   │   ├── xilx.cpp
+│   │   └── xilx.o
+│   ├── core
+│   │   ├── Makefile
+│   │   ├── Makefile.dep
+│   │   ├── __assembly.h
+│   │   ├── __assembly_layout.h
+│   │   ├── __utils.h
+│   │   ├── __vtype_traits.h
+│   │   ├── __xil.h
+│   │   ├── assembly.cpp
+│   │   ├── assembly.o
+│   │   ├── assembly_layout.cpp
+│   │   ├── assembly_layout.o
+│   │   ├── assembly_reader.cpp
+│   │   ├── assembly_reader.o
+│   │   ├── assembly_writer.cpp
+│   │   ├── assembly_writer.o
+│   │   ├── core.cpp
+│   │   ├── core.o
+│   │   ├── expression_executor.cpp
+│   │   ├── expression_executor.h
+│   │   ├── expression_executor.o
+│   │   ├── system_type.cpp
+│   │   ├── system_type.o
+│   │   ├── utils.cpp
+│   │   ├── utils.o
+│   │   ├── xil.cpp
+│   │   └── xil.o
+│   ├── exec
+│   │   ├── Makefile
+│   │   ├── Makefile.dep
+│   │   ├── commands.cpp
+│   │   ├── commands.h
+│   │   ├── commands.o
+│   │   ├── exec.cpp
+│   │   ├── exec.o
+│   │   ├── parser.cpp
+│   │   ├── parser.h
+│   │   ├── parser.o
+│   │   ├── pool.cpp
+│   │   ├── pool.o
+│   │   ├── utils.cpp
+│   │   ├── utils.h
+│   │   └── utils.o
+│   ├── lang_cs
+│   │   ├── Makefile
+│   │   ├── Makefile.dep
+│   │   ├── __cs_token_type.h
+│   │   ├── ast.cpp
+│   │   ├── ast.h
+│   │   ├── ast.o
+│   │   ├── ast_builder.cpp
+│   │   ├── ast_builder.h
+│   │   ├── ast_builder.o
+│   │   ├── cs_analyze_tree.cpp
+│   │   ├── cs_analyze_tree.h
+│   │   ├── cs_analyze_tree.o
+│   │   ├── cs_token_reader.cpp
+│   │   ├── cs_token_reader.o
+│   │   ├── cs_token_type.cpp
+│   │   ├── cs_token_type.o
+│   │   ├── expressions.cpp
+│   │   ├── expressions.h
+│   │   ├── expressions.o
+│   │   ├── lang_cs.cpp
+│   │   ├── lang_cs.o
+│   │   ├── services.cpp
+│   │   ├── services.h
+│   │   ├── services.o
+│   │   ├── text.csec
+│   │   ├── text.src
+│   │   ├── utils.cpp
+│   │   ├── utils.h
+│   │   └── utils.o
+│   ├── lang_lq
+│   │   ├── Makefile
+│   │   ├── Makefile.dep
+│   │   ├── lang_lq.cpp
+│   │   └── lang_lq.o
+│   ├── mm
+│   │   ├── Makefile
+│   │   ├── Makefile.dep
+│   │   ├── mm.cpp
+│   │   └── mm.o
+│   ├── rt
+│   │   ├── Makefile
+│   │   ├── Makefile.dep
+│   │   ├── __assembly_loader.h
+│   │   ├── __layout.h
+│   │   ├── assembly_loader.cpp
+│   │   ├── assembly_loader.o
+│   │   ├── layout.cpp
+│   │   ├── layout.o
+│   │   ├── rt.cpp
+│   │   └── rt.o
+│   └── rtlib
+│       ├── Makefile
+│       ├── Makefile.dep
+│       ├── rtlib.cpp
+│       ├── rtlib.o
+│       ├── system.cpp
+│       └── system.o
+├── os
+│   ├── Makefile
+│   └── linux
+│       ├── Makefile
+│       ├── Makefile.dep
+│       ├── os.cpp
+│       └── os.o
+├── run
+├── test
+│   ├── default
+│   │   ├── Makefile
+│   │   └── test.cpp
+│   └── projects
+│       ├── Project1
+│       │   ├── Project1.cs
+│       │   └── Project1.project
+│       └── Solution1.solution
+└── tools
+    ├── csec
+    ├── text2cpp.py
+    └── xfunctions
+}}}
+
+
+
+
+

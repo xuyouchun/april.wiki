@@ -12,24 +12,24 @@
 
 　　这是一个简单的算法，实现了从各种字符串到数字的转换。
 
-　　支持以下类型：
+　　支持以下数字类型的转换：
 
 {{{
-        123                 // Integer
-        123.456             // Double
-        0123                // Octonary
-        0xF0                // Hexadecimal
-        123e+10             // Scientific notation
+    123                 // Integer
+    123.456             // Double
+    0123                // Octonary
+    0xF0                // Hexadecimal
+    123e+10             // Scientific notation
 
-        010101B             // Binary
-        10F0H               // Hexadecimal
-        123L                // Long integer
-        123.456F            // Float
-        123.456L            // Long double
-        123U                // unsigned int
-        123UL               // unsigned long
+    010101B             // Binary
+    10F0H               // Hexadecimal
+    123L                // Long integer
+    123.456F            // Float
+    123.456L            // Long double
+    123U                // unsigned int
+    123UL               // unsigned long
 
-        123'456'789         // Numeric separator
+    123'456'789         // Numeric separator
 }}}
 
 ----

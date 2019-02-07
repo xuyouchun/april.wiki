@@ -38,9 +38,9 @@
 
 　　源码地址：
 
-　　https://github.com/xuyouchun/april/blob/master/algorithm/__numeric.h
+　　https://github.com/xuyouchun/april/blob/master/algorithm/__numeric.h （头文件）
 
-　　https://github.com/xuyouchun/april/blob/master/algorithm/numeric.cpp
+　　https://github.com/xuyouchun/april/blob/master/algorithm/numeric.cpp （实现）
 
 ----
 

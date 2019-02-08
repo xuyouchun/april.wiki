@@ -74,6 +74,7 @@
 
             // 泛型
             Directory<int, long> obj = new Directory<int, long>();
+            MyClass<int>.DoSomething<long>(10, 20);
 
             // typedef（这个是对C#的扩展）
             typedef int Int;

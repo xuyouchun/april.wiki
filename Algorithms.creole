@@ -64,15 +64,15 @@
 }}}
 　　上述只是简单的语法，而实际情况则复杂得多，比如下面是C#表达式的语法定义：（依然是简化了一下）
 {{{
-   $_single_expression: ($__item:                    # $__item子分支直接定义在了$_single_expression分支内
+   $_single_expression: ($__item:          # $__item子分支直接定义在了$_single_expression分支内
          name | $cvalue | base | this
        | $index | $function | $new | $new_array | $type_of  # 这些分支都另外有单独的定义
        | $type_cast_exp| $default_value | $type_name_exp    # 这些分支都另外有单独的定义
        | \( $_expression (, $_expression)* \)
-       ) (. $__item)*                                # 表示$__item子分支可以以.分隔的形式重复若干次
+       ) (. $__item)*                      # 表示$__item子分支可以以.分隔的形式重复若干次
    ;
 
-   $_expression:                                     # $_expression是多个$_single_expression的组合
+   $_expression:                           # $_expression是多个$_single_expression的组合
        $_single_expression
        (
            (
@@ -83,9 +83,9 @@
              | &&  | \|\|
              | \|  | ^   | &   | \|= | &= | ^=
              | as  | is
-           ) $_expression                              # binary operator：       x + y
-         | \? $_expression `\: $_expression            # xxx? xxx : xxx          ? :
-         | (\+\+ | --)                                 # right unary operator    x--
+           ) $_expression                    # binary operator：       x + y
+         | \? $_expression `\: $_expression  # xxx? xxx : xxx          ? :
+         | (\+\+ | --)                       # right unary operator    x--
        )*
        | (`\+ | `- | `\+\+ | `-- | ! | ~ ) $_expression  # left unary operator:  ++x, -x
    ;

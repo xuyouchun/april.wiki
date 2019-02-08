@@ -29,7 +29,7 @@
              this.Value1 = value1;              // 字段赋值
         }
 
-        private int Value1 = 1;                  // 字段定义，赋值
+        private int Value1 = 1;                 // 字段定义，赋值
 
         public virtual int GetValue()           // 虚函数
         {
@@ -49,6 +49,30 @@
         public override int GetValue()          // 虚函数重载
         {
             return this.Value2;
+        }
+    };
+
+    public static Program
+    {
+        public static void Main()
+        {
+            MyClass1 obj = MyClass2(10);        // 创建对象
+            Console.WriteLine(obj.GetValue());  // 调用函数
+
+            // for 语句，另外，也实现了while, do...while, switch语句
+            int sum = 0;
+            for(int k = 1; k <= 10; k++)
+            {
+                sum += k;
+            }
+
+            Console.WriteLine(sum);
+
+            // 数组
+            int[] arr = new int[] { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 };
+            Console.WriteLine(arr[5]);
+
+            
         }
     };
 }}}

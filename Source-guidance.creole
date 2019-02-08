@@ -123,41 +123,29 @@
 │   │   └── util.h             #   工具集
 │   ├── compile                # 公共编译器
 │   │   ├── Makefile           #   该模块的Makefile
-│   │   ├── __analyze_stack.h
-│   │   ├── __analyze_tree.h
-│   │   ├── __analyze_utils.h
-│   │   ├── __ast.h
-│   │   ├── __ast_utils.h
-│   │   ├── __expression.h
-│   │   ├── __helper.h
-│   │   ├── __statements.h
-│   │   ├── __token_reader.h
-│   │   ├── __xilx.h
-│   │   ├── analyze_stack.cpp
-│   │   ├── analyze_stack.o
-│   │   ├── analyze_tree.cpp
-│   │   ├── analyze_tree.o
-│   │   ├── analyze_utils.cpp
-│   │   ├── analyze_utils.o
-│   │   ├── ast.cpp
-│   │   ├── ast.o
-│   │   ├── ast_factory.cpp
-│   │   ├── ast_factory.o
-│   │   ├── ast_utils.cpp
-│   │   ├── ast_utils.o
-│   │   ├── compile.cpp
-│   │   ├── compile.o
-│   │   ├── expression.cpp
-│   │   ├── expression.o
-│   │   ├── statements.cpp
-│   │   ├── statements.o
-│   │   ├── token_reader.cpp
-│   │   ├── token_reader.o
-│   │   ├── utils.cpp
-│   │   ├── utils.h
-│   │   ├── utils.o
-│   │   ├── xilx.cpp
-│   │   └── xilx.o
+│   │   ├── __analyze_stack.h  #   表达式解析器
+│   │   ├── __analyze_tree.h   #   通用语法解析器
+│   │   ├── __analyze_utils.h  #   编译器工具集
+│   │   ├── __ast.h            #   语法树构建
+│   │   ├── __ast_utils.h      #   语法树构建工具集
+│   │   ├── __expression.h     #   表达式定义
+│   │   ├── __helper.h         #   语法树构建工具集（供外部使用）
+│   │   ├── __statements.h     #   语句定义
+│   │   ├── __token_reader.h   #   词法分析器
+│   │   ├── __xilx.h           #   伪指令集（用于生成指令集）
+│   │   ├── analyze_stack.cpp  #   表达式解析器（实现）
+│   │   ├── analyze_tree.cpp   #   通用语法解器（实现）
+│   │   ├── analyze_utils.cpp  #   语法分析器工具集（实现）
+│   │   ├── ast.cpp            #   语法树构建（实现）
+│   │   ├── ast_factory.cpp    #   分析器创建工厂
+│   │   ├── ast_utils.cpp      #   语法树构建程序集（实现）
+│   │   ├── compile.cpp        #   编译器（实现）
+│   │   ├── expression.cpp     #   表达式转换为中间语言指令集（实现）
+│   │   ├── statements.cpp     #   语句转换为程序集（例如for语句转换为一系列跳转指令）
+│   │   ├── token_reader.cpp   #   词法分析器（实现）
+│   │   ├── utils.cpp          #   编译器工具集
+│   │   ├── utils.h            #   编译器工具集
+│   │   └── xilx.cpp           #   伪指令集（用于生成指令集，实现）
 │   ├── core
 │   │   ├── Makefile
 │   │   ├── Makefile.dep

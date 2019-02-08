@@ -31,6 +31,12 @@
 
         private int Value1 = 1;                 // 字段定义，赋值
 
+        public int Property1                    // 属性
+        {
+            get { return Value1;  }
+            set { Value1 = value; }
+        }
+
         public virtual int GetValue()           // 虚函数
         {
             return this.Value1;                 // 函数返回值

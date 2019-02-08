@@ -80,7 +80,7 @@
 
             // 泛型
             Directory<int, long> obj = new Directory<int, long>();
-            MyClass<int>.DoSomething<long>(10, 20);
+            MyClass<int, long>.DoSomething<float>(10, 20, 30f);
 
             // typedef（这个是对C#的扩展）
             typedef int Int;
@@ -94,5 +94,14 @@
             int y = a > b? a : a < b? b : 0;   // ? : 运算符
 
         }
+    };
+
+    // 泛型
+    class MyClass<T, K> where T : MyClass1, K : MyClass2
+    {
+         public static void DoSomething<V>(T t, K k, V v)
+         {
+             ... 
+         }
     };
 }}}

@@ -18,256 +18,216 @@
 
 **模块目录**
 {{{
-├── algorithm                  # 通用算法与数据结构
-├── arch                       # 与计算机体系结构相关的代码
-├── common                     # 基础类型定义，一些基础功能
-├── external                   # 外部引用代码
-├── lib                        # 基础工具集
+├── algorithm                        # 通用算法与数据结构
+├── arch                             # 与计算机体系结构相关的代码
+├── common                           # 基础类型定义，一些基础功能
+├── external                         # 外部引用代码
+├── lib                              # 基础工具集
 ├── modules
-│   ├── april                  # 主程序
-│   ├── compile                # 代码编译模块，定义编译器，表达式解析器，中间语言生成。
-│   ├── core                   # 核心定义模块，定义程序集，DOM树。
-│   ├── exec                   # 解释执行器
-│   ├── lang_cs                # C#编译器
-│   ├── lang_lq                # Linq编译器（尚未实现）
-│   ├── mm                     # 内存管理器（尚未实现）
-│   ├── rt                     # 运行时程序集的解析
-│   └── rtlib                  # 内置函数集
-└── os                         # 与操作系统相关的代码
+│   ├── april                        # 主程序
+│   ├── compile                      # 代码编译模块，定义编译器，表达式解析器，中间语言生成。
+│   ├── core                         # 核心定义模块，定义程序集，DOM树。
+│   ├── exec                         # 解释执行器
+│   ├── lang_cs                      # C#编译器
+│   ├── lang_lq                      # Linq编译器（尚未实现）
+│   ├── mm                           # 内存管理器（尚未实现）
+│   ├── rt                           # 运行时程序集的解析
+│   └── rtlib                        # 内置函数集
+└── os                               # 与操作系统相关的代码
 }}}
 
 **源码目录**
 {{{
-├── Makefile                   # Makefile主文件
-├── Makefile.options           # Makefile自定义的一些参数
-├── Makefile.rule              # Makefile核心代码，各模块的Makefile都包含该文件
-├── README.md                  # README文件
-├── algorithm                  # 算法模块，通用算法与数据结构
-│   ├── Makefile               #   算法模块Makefile文件
-│   ├── __collections.h        #   集合类型定义，多为类模板
-│   ├── __numeric.h            #   字符串与数字的转换，头文件
-│   ├── __property.h           #   属性定义，定义一组常量的属性，用于快速查询。
-│   ├── __resource.h           #   资源池定义
-│   ├── __std.h                #   stl算法为的封装
-│   ├── __string.h             #   字符串算法集合（定义）
-│   ├── __thread.h             #   线程算法集合（定义）
-│   ├── algorithm.cpp          #   算法实现
-│   ├── collections.cpp        #   集合类型实现
-│   ├── numeric.cpp            #   字符串转换为数字（实现）
-│   ├── string.cpp             #   字符串算法集合（实现）
-│   └── thread.cpp             #   线程算法集合（实现）
-├── arch                       # 计算机体系结构相关代码
-│   ├── Makefile               #   该模块的Makefile
-│   └── x86_64                 #   x86_64体系结构相关代码
-│       ├── Makefile           #   x86_64体系结构的Makefile
-│       ├── __types.cpp        #   x86_64体系结构的类型定义（相关实现）
-│       ├── __types.h          #   x86_64体系结构的类型定义
-│       └── arch.cpp           #   x86_64体系结构的源码实现
-├── common                     # 公共模块
-│   ├── Makefile               #   公共模块的Makefile
-│   ├── __enum.h               #   枚举类型的扩展功能，提供枚举值的名字，描述查询功能
-│   ├── __log.h                #   日志记录功能
-│   ├── __stream.h             #   流的扩展定义
-│   ├── __string.h             #   字符串转换
-│   ├── common.cpp             #   公共模块源码实现
-│   └── log.cpp                #   日志记录功能（实现）
-├── core_lib                   # 通用类库
-│   └── System                 #   系统通用类库
-│       ├── Console.cs         #   控制台输入输出
-│       ├── System.cs          #   编译时Attribute定义
-│       ├── System.project     #   System.project
-│       └── types.cs           #   公共类型定义
-├── external                   # 外部代码引用
-│   └── cmdline                #   命令行解析工具
+├── Makefile                         # Makefile主文件
+├── Makefile.options                 # Makefile自定义的一些参数
+├── Makefile.rule                    # Makefile核心代码，各模块的Makefile都包含该文件
+├── README.md                        # README文件
+├── algorithm                        # 算法模块，通用算法与数据结构
+│   ├── Makefile                     #   算法模块Makefile文件
+│   ├── __collections.h              #   集合类型定义，多为类模板
+│   ├── __numeric.h                  #   字符串与数字的转换，头文件
+│   ├── __property.h                 #   属性定义，定义一组常量的属性，用于快速查询。
+│   ├── __resource.h                 #   资源池定义
+│   ├── __std.h                      #   stl算法为的封装
+│   ├── __string.h                   #   字符串算法集合（定义）
+│   ├── __thread.h                   #   线程算法集合（定义）
+│   ├── algorithm.cpp                #   算法实现
+│   ├── collections.cpp              #   集合类型实现
+│   ├── numeric.cpp                  #   字符串转换为数字（实现）
+│   ├── string.cpp                   #   字符串算法集合（实现）
+│   └── thread.cpp                   #   线程算法集合（实现）
+├── arch                             # 计算机体系结构相关代码
+│   ├── Makefile                     #   该模块的Makefile
+│   └── x86_64                       #   x86_64体系结构相关代码
+│       ├── Makefile                 #   x86_64体系结构的Makefile
+│       ├── __types.cpp              #   x86_64体系结构的类型定义（相关实现）
+│       ├── __types.h                #   x86_64体系结构的类型定义
+│       └── arch.cpp                 #   x86_64体系结构的源码实现
+├── common                           # 公共模块
+│   ├── Makefile                     #   公共模块的Makefile
+│   ├── __enum.h                     #   枚举类型的扩展功能，提供枚举值的名字，描述查询功能
+│   ├── __log.h                      #   日志记录功能
+│   ├── __stream.h                   #   流的扩展定义
+│   ├── __string.h                   #   字符串转换
+│   ├── common.cpp                   #   公共模块源码实现
+│   └── log.cpp                      #   日志记录功能（实现）
+├── core_lib                         # 通用类库
+│   └── System                       #   系统通用类库
+│       ├── Console.cs               #   控制台输入输出
+│       ├── System.cs                #   编译时Attribute定义
+│       ├── System.project           #   System.project
+│       └── types.cs                 #   公共类型定义
+├── external                         # 外部代码引用
+│   └── cmdline                      #   命令行解析工具
 │       └── cmdline.h
-├── global                     # 全局常量定义模块
-│   ├── Makefile               #   该模块的Makefile
-│   ├── base.h                 #   nullptr的定义
-│   └── default                #   默认的常量定义
-│       ├── Makefile           #     该模块的Makefile
-│       ├── global.cpp         #     默认的实现
-│       └── global.h           #     默认的常量定义
-├── include                    # 各模块的头文件
-│   ├── algorithm.h            #   算法模块头文件
-│   ├── arch.h                 #   计算机体系结构模块头文件
-│   ├── common.h               #   公共模块头文件
-│   ├── config.h               #   公共配置头文件
-│   ├── lib.h                  #   基础工具集头文件
-│   ├── modules                #   April模块头文件
-│   │   ├── april.h            #     主程序模块头文件
-│   │   ├── compile.h          #     编译模块头文件
-│   │   ├── core.h             #     核心定义模块头文件
-│   │   ├── exec.h             #     解析执行器头文件
-│   │   ├── jc.h               #     April常量头文件
-│   │   ├── lang_cs.h          #     C#编译器头文件
-│   │   ├── lang_lq.h          #     Linq编译器头文件
-│   │   ├── mm.h               #     内存管理器头文件
-│   │   ├── rt.h               #     运行时Assembly解析头文件
-│   │   └── rtlib.h            #     运行时函数调用头文件
-│   └── os.h                   # 操作系统相关功能定义头文件
-├── lib                        # 基础工具集头文件
-│   ├── Makefile               #   该模块的Makefile
-│   ├── file.cpp               #   文件读写，目录遍历等功能的封装
-│   ├── lib.cpp                #   其它小功能的实现
-├── libs                       # 编译生成目录
-├── make                       # make脚本
-├── modules                    # April模块
-│   ├── april                  # April主模块
-│   │   ├── Makefile           #   该模块的Makefile
-│   │   ├── __compiler.h       #   编译器调用封装
-│   │   ├── __parser.h         #   参数解析
-│   │   ├── april.cpp          #   April主功能
-│   │   ├── compiler.cpp       #   编译器调用封装
-│   │   ├── parser.cpp         #   参数解析（实现）
-│   │   ├── util.cpp           #   工具集（实现）
-│   │   └── util.h             #   工具集
-│   ├── compile                # 公共编译器
-│   │   ├── Makefile           #   该模块的Makefile
-│   │   ├── __analyze_stack.h  #   表达式解析器
-│   │   ├── __analyze_tree.h   #   通用语法解析器
-│   │   ├── __analyze_utils.h  #   编译器工具集
-│   │   ├── __ast.h            #   语法树构建
-│   │   ├── __ast_utils.h      #   语法树构建工具集
-│   │   ├── __expression.h     #   表达式定义
-│   │   ├── __helper.h         #   语法树构建工具集（供外部使用）
-│   │   ├── __statements.h     #   语句定义
-│   │   ├── __token_reader.h   #   词法分析器
-│   │   ├── __xilx.h           #   伪指令集（用于生成指令集）
-│   │   ├── analyze_stack.cpp  #   表达式解析器（实现）
-│   │   ├── analyze_tree.cpp   #   通用语法解器（实现）
-│   │   ├── analyze_utils.cpp  #   语法分析器工具集（实现）
-│   │   ├── ast.cpp            #   语法树构建（实现）
-│   │   ├── ast_factory.cpp    #   分析器创建工厂
-│   │   ├── ast_utils.cpp      #   语法树构建程序集（实现）
-│   │   ├── compile.cpp        #   编译器（实现）
-│   │   ├── expression.cpp     #   表达式转换为中间语言指令集（实现）
-│   │   ├── statements.cpp     #   语句转换为程序集（例如for语句转换为一系列跳转指令）
-│   │   ├── token_reader.cpp   #   词法分析器（实现）
-│   │   ├── utils.cpp          #   编译器工具集
-│   │   ├── utils.h            #   编译器工具集
-│   │   └── xilx.cpp           #   伪指令集（用于生成指令集，实现）
-│   ├── core
-│   │   ├── Makefile
-│   │   ├── Makefile.dep
-│   │   ├── __assembly.h
-│   │   ├── __assembly_layout.h
-│   │   ├── __utils.h
-│   │   ├── __vtype_traits.h
-│   │   ├── __xil.h
-│   │   ├── assembly.cpp
-│   │   ├── assembly.o
-│   │   ├── assembly_layout.cpp
-│   │   ├── assembly_layout.o
-│   │   ├── assembly_reader.cpp
-│   │   ├── assembly_reader.o
-│   │   ├── assembly_writer.cpp
-│   │   ├── assembly_writer.o
-│   │   ├── core.cpp
-│   │   ├── core.o
-│   │   ├── expression_executor.cpp
-│   │   ├── expression_executor.h
-│   │   ├── expression_executor.o
-│   │   ├── system_type.cpp
-│   │   ├── system_type.o
-│   │   ├── utils.cpp
-│   │   ├── utils.o
-│   │   ├── xil.cpp
-│   │   └── xil.o
-│   ├── exec
-│   │   ├── Makefile
-│   │   ├── Makefile.dep
-│   │   ├── commands.cpp
-│   │   ├── commands.h
-│   │   ├── commands.o
-│   │   ├── exec.cpp
-│   │   ├── exec.o
-│   │   ├── parser.cpp
-│   │   ├── parser.h
-│   │   ├── parser.o
-│   │   ├── pool.cpp
-│   │   ├── pool.o
-│   │   ├── utils.cpp
-│   │   ├── utils.h
-│   │   └── utils.o
-│   ├── lang_cs
-│   │   ├── Makefile
-│   │   ├── Makefile.dep
-│   │   ├── __cs_token_type.h
-│   │   ├── ast.cpp
-│   │   ├── ast.h
-│   │   ├── ast.o
-│   │   ├── ast_builder.cpp
-│   │   ├── ast_builder.h
-│   │   ├── ast_builder.o
-│   │   ├── cs_analyze_tree.cpp
-│   │   ├── cs_analyze_tree.h
-│   │   ├── cs_analyze_tree.o
-│   │   ├── cs_token_reader.cpp
-│   │   ├── cs_token_reader.o
-│   │   ├── cs_token_type.cpp
-│   │   ├── cs_token_type.o
-│   │   ├── expressions.cpp
-│   │   ├── expressions.h
-│   │   ├── expressions.o
-│   │   ├── lang_cs.cpp
-│   │   ├── lang_cs.o
-│   │   ├── services.cpp
-│   │   ├── services.h
-│   │   ├── services.o
-│   │   ├── text.csec
-│   │   ├── text.src
-│   │   ├── utils.cpp
-│   │   ├── utils.h
-│   │   └── utils.o
-│   ├── lang_lq
-│   │   ├── Makefile
-│   │   ├── Makefile.dep
-│   │   ├── lang_lq.cpp
-│   │   └── lang_lq.o
-│   ├── mm
-│   │   ├── Makefile
-│   │   ├── Makefile.dep
-│   │   ├── mm.cpp
-│   │   └── mm.o
-│   ├── rt
-│   │   ├── Makefile
-│   │   ├── Makefile.dep
-│   │   ├── __assembly_loader.h
-│   │   ├── __layout.h
-│   │   ├── assembly_loader.cpp
-│   │   ├── assembly_loader.o
-│   │   ├── layout.cpp
-│   │   ├── layout.o
-│   │   ├── rt.cpp
-│   │   └── rt.o
-│   └── rtlib
-│       ├── Makefile
-│       ├── Makefile.dep
-│       ├── rtlib.cpp
-│       ├── rtlib.o
-│       ├── system.cpp
-│       └── system.o
-├── os
-│   ├── Makefile
-│   └── linux
-│       ├── Makefile
-│       ├── Makefile.dep
-│       ├── os.cpp
-│       └── os.o
-├── run
-├── test
-│   ├── default
-│   │   ├── Makefile
-│   │   └── test.cpp
-│   └── projects
-│       ├── Project1
-│       │   ├── Project1.cs
-│       │   └── Project1.project
-│       └── Solution1.solution
-└── tools
-    ├── csec
-    ├── text2cpp.py
-    └── xfunctions
+├── global                           # 全局常量定义模块
+│   ├── Makefile                     #   该模块的Makefile
+│   ├── base.h                       #   nullptr的定义
+│   └── default                      #   默认的常量定义
+│       ├── Makefile                 #     该模块的Makefile
+│       ├── global.cpp               #     默认的实现
+│       └── global.h                 #     默认的常量定义
+├── include                          # 各模块的头文件
+│   ├── algorithm.h                  #   算法模块头文件
+│   ├── arch.h                       #   计算机体系结构模块头文件
+│   ├── common.h                     #   公共模块头文件
+│   ├── config.h                     #   公共配置头文件
+│   ├── lib.h                        #   基础工具集头文件
+│   ├── modules                      #   April模块头文件
+│   │   ├── april.h                  #     主程序模块头文件
+│   │   ├── compile.h                #     编译模块头文件
+│   │   ├── core.h                   #     核心定义模块头文件
+│   │   ├── exec.h                   #     解析执行器头文件
+│   │   ├── jc.h                     #     April常量头文件
+│   │   ├── lang_cs.h                #     C#编译器头文件
+│   │   ├── lang_lq.h                #     Linq编译器头文件
+│   │   ├── mm.h                     #     内存管理器头文件
+│   │   ├── rt.h                     #     运行时Assembly解析头文件
+│   │   └── rtlib.h                  #     运行时函数调用头文件
+│   └── os.h                         # 操作系统相关功能定义头文件
+├── lib                              # 基础工具集头文件
+│   ├── Makefile                     #   该模块的Makefile
+│   ├── file.cpp                     #   文件读写，目录遍历等功能的封装
+│   ├── lib.cpp                      #   其它小功能的实现
+├── libs                             # 编译生成目录
+├── make                             # make脚本
+├── modules                          # April模块
+│   ├── april                        # April主模块
+│   │   ├── Makefile                 #   该模块的Makefile
+│   │   ├── __compiler.h             #   编译器调用封装
+│   │   ├── __parser.h               #   参数解析
+│   │   ├── april.cpp                #   April主功能
+│   │   ├── compiler.cpp             #   编译器调用封装
+│   │   ├── parser.cpp               #   参数解析（实现）
+│   │   ├── util.cpp                 #   工具集（实现）
+│   │   └── util.h                   #   工具集
+│   ├── compile                      # 公共编译器
+│   │   ├── Makefile                 #   该模块的Makefile
+│   │   ├── __analyze_stack.h        #   表达式解析器
+│   │   ├── __analyze_tree.h         #   通用语法解析器
+│   │   ├── __analyze_utils.h        #   编译器工具集
+│   │   ├── __ast.h                  #   语法树构建
+│   │   ├── __ast_utils.h            #   语法树构建工具集
+│   │   ├── __expression.h           #   表达式定义
+│   │   ├── __helper.h               #   语法树构建工具集（供外部使用）
+│   │   ├── __statements.h           #   语句定义
+│   │   ├── __token_reader.h         #   词法分析器
+│   │   ├── __xilx.h                 #   伪指令集（用于生成指令集）
+│   │   ├── analyze_stack.cpp        #   表达式解析器（实现）
+│   │   ├── analyze_tree.cpp         #   通用语法解器（实现）
+│   │   ├── analyze_utils.cpp        #   语法分析器工具集（实现）
+│   │   ├── ast.cpp                  #   语法树构建（实现）
+│   │   ├── ast_factory.cpp          #   分析器创建工厂
+│   │   ├── ast_utils.cpp            #   语法树构建程序集（实现）
+│   │   ├── compile.cpp              #   编译器（实现）
+│   │   ├── expression.cpp           #   表达式转换为中间语言指令集（实现）
+│   │   ├── statements.cpp           #   语句转换为程序集（例如for语句转换为一系列跳转指令）
+│   │   ├── token_reader.cpp         #   词法分析器（实现）
+│   │   ├── utils.cpp                #   编译器工具集
+│   │   ├── utils.h                  #   编译器工具集
+│   │   └── xilx.cpp                 #   伪指令集（用于生成指令集，实现）
+│   ├── core                         # April核心定义类
+│   │   ├── Makefile                 #   该模块的Makefile
+│   │   ├── __assembly.h             #   Assembly程序集定义
+│   │   ├── __assembly_layout.h      #   Assembly程序集元素的定义
+│   │   ├── __utils.h                #   工具集
+│   │   ├── __vtype_traits.h         #   类型解析及转换
+│   │   ├── __xil.h                  #   中间语言指令集定义
+│   │   ├── assembly.cpp             #   Assembly程序集（实现）
+│   │   ├── assembly_layout.cpp      #   Assembly程序集元素（实现）
+│   │   ├── assembly_reader.cpp      #   Assembly程序集读取
+│   │   ├── assembly_writer.cpp      #   Assembly程序集写入
+│   │   ├── core.cpp                 #   核心定义的实现部分
+│   │   ├── expression_executor.cpp  #   表达式执行（实现）
+│   │   ├── expression_executor.h    #   表达式执行（定义）
+│   │   ├── system_type.cpp          #   系统类型实现
+│   │   ├── utils.cpp                #   工具集
+│   │   └── xil.cpp                  #   中间语言指令集（实现）
+│   ├── exec                         # 解释执行器
+│   │   ├── Makefile                 #   该模块的Makefile
+│   │   ├── commands.cpp             #   指令集的实现
+│   │   ├── commands.h               #   指令集（头文件）
+│   │   ├── exec.cpp                 #   解释执行器的实现
+│   │   ├── parser.cpp               #   中间语言解析器
+│   │   ├── parser.h                 #   中间语言解析器（定义）
+│   │   ├── pool.cpp                 #   资源池
+│   │   ├── utils.cpp                #   工具集（实现）
+│   │   └── utils.h                  #   工具集（定义）
+│   ├── lang_cs                      # C#语言
+│   │   ├── Makefile                 #   该模块的Makefile
+│   │   ├── __cs_token_type.h        #   定义C#语言的token
+│   │   ├── ast.cpp                  #   C#语言的语法树节点（实现）
+│   │   ├── ast.h                    #   C#语言的语法树节点
+│   │   ├── ast_builder.cpp          #   C#语言语法树的构建（实现）
+│   │   ├── ast_builder.h            #   C#语言语法树的构建（定义）
+│   │   ├── cs_analyze_tree.cpp      #   C#语言模式（实现）
+│   │   ├── cs_analyze_tree.h        #   C#语言模式（定义）
+│   │   ├── cs_token_reader.cpp      #   C#语言词法分析器
+│   │   ├── cs_token_type.cpp        #   C#语言的token（实现）
+│   │   ├── expressions.cpp          #   C#语言的表达式（实现）
+│   │   ├── expressions.h            #   C#语言的表达式（定义）
+│   │   ├── lang_cs.cpp              #   C#语言实现部分
+│   │   ├── services.cpp             #   C#语言的自定义服务（实现）
+│   │   ├── services.h               #   C#语言的自定义服务（定义）
+│   │   ├── text.src                 #   C#语言模式定义
+│   │   ├── utils.cpp                #   工具集（实现）
+│   │   └── utils.h                  #   工具集（定义）
+│   ├── lang_lq                      # linq语言（尚未实现）
+│   │   ├── Makefile                 #   该模块的Makefile文件
+│   │   └── lang_lq.cpp              #   linq的实现
+│   ├── mm                           # 内存管理器（尚未实现）
+│   │   ├── Makefile                 #   该模块的Makefile
+│   │   └── mm.cpp                   #   内存管理器的实现
+│   ├── rt                           # 运行时程序集加载分析
+│   │   ├── Makefile                 #   该模块的Makefile
+│   │   ├── __assembly_loader.h      #   程序集加载器
+│   │   ├── __layout.h               #   变量布局，类型分析器
+│   │   ├── assembly_loader.cpp      #   程序集加载器（实现）
+│   │   ├── layout.cpp               #   变量布局，类型分析器
+│   │   └── rt.cpp                   #   运行时程序集实现部分
+│   └── rtlib                        # 运行时函数定义与实现
+│       ├── Makefile                 #   该模块的Makefile
+│       ├── rtlib.cpp                #   一些辅助类的实现
+│       └── system.cpp               #   系统函数部分的实现
+├── os                               # 操作系统相关实现
+│   ├── Makefile                     #   该模块的Makefile
+│   └── linux                        #   Linux操作系统相关的实现
+│       ├── Makefile                 #     该模块的程序集
+│       └── os.cpp                   #     Linux操作系统相关的实现
+├── run                              # 编译并运行的脚本
+├── test                             # 单元测试模块
+│   ├── default                      #   默认测试模块
+│   │   ├── Makefile                 #     该模块的Makefile
+│   │   └── test.cpp                 #     单元测试源码
+│   └── projects                     #   示例源码
+│       ├── Project1                 #     Project1示例源码
+│       │   ├── Project1.cs          #         Project1示例源码
+│       │   └── Project1.project     #         Project1的项目文件
+│       └── Solution1.solution       #     示例源码的解决方案Solution1
+└── tools                            # 工具集（脚本）
+    ├── csec                         #   将*.src文件调用相应的工具转换为相应的格式
+    ├── text2cpp.py                  #   将*.src文件转换为c++文件，用便利的方式定义一种字符串
+    └── xfunctions                   #   shell工具函数库
 }}}
 
 

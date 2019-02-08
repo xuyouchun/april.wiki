@@ -129,7 +129,7 @@
 
 **其它算法**
 
-　　April中还有若干算法，难以一一展开论述，以下是几个有趣的源码地址：
+　　April中还有若干算法，难以一一展开论述，以下是几个源码地址：
 
 　　字符串各种编码的转换：
 
@@ -165,7 +165,7 @@
 
 　　https://github.com/xuyouchun/april/blob/master/modules/compile/ast.cpp
 
-　　表达式转换为中间语言指令集
+　　表达式转换为中间语言指令集：
 
 　　https://github.com/xuyouchun/april/blob/master/modules/compile/__expression.h
 
@@ -177,7 +177,7 @@
 
 　　https://github.com/xuyouchun/april/blob/master/modules/compile/statements.cpp
 
-　　解释运行器
+　　解释运行器：
 
 　　https://github.com/xuyouchun/april/blob/master/modules/exec/commands.cpp
 

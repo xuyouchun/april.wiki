@@ -72,7 +72,15 @@
             int[] arr = new int[] { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 };
             Console.WriteLine(arr[5]);
 
-            
+            // 泛型
+            Directory<int, long> obj = new Directory<int, long>();
+
+            // typedef（这个是对C#的扩展）
+            typedef int Int;
+            typedef Directory<int, TValue> IntDirectory<TValue>;  // 可以定义一个偏特化类型
+            typedef MyDirectory<long> IntLongDirectory;
+
+            // 
         }
     };
 }}}

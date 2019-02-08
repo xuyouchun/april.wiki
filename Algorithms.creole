@@ -60,15 +60,15 @@
 }}}
 　　上述只是简单的语法，而实际情况则复杂得多，比如下面是C#表达式的语法定义：（依然是简化了一下）
 {{{
-   $_single_expression: ($__item:
+   $_single_expression: ($__item:                    # $__item子分支直接定义在了$_single_expression分支内
          name | $cvalue | base | this
-       | $index | $function | $new | $new_array | $type_of | $type_cast_exp
-       | $default_value | $type_name_exp
+       | $index | $function | $new | $new_array | $type_of  # 这些分支都另外有单独的定义
+       | $type_cast_exp| $default_value | $type_name_exp    # 这些分支都另外有单独的定义
        | \( $_expression (, $_expression)* \)
-       ) (. $__item)*
+       ) (. $__item)*                                # 表示$__item子分支可以以.分隔的形式重复若干次
    ;
 
-   $_expression:
+   $_expression:                                     # $_expression是多个$_single_expression的组合
        $_single_expression
        (
            (
@@ -79,15 +79,32 @@
              | &&  | \|\|
              | \|  | ^   | &   | \|= | &= | ^=
              | as  | is
-           ) $_expression                              # binary operator
+           ) $_expression                              # binary operator：       x + y
          | \? $_expression `\: $_expression            # xxx? xxx : xxx          ? :
-         | (\+\+ | --)                                 # right unary operator
+         | (\+\+ | --)                                 # right unary operator    x--
        )*
-       | (`\+ | `- | `\+\+ | `-- | ! | ~ ) $_expression  # left unary operator
+       | (`\+ | `- | `\+\+ | `-- | ! | ~ ) $_expression  # left unary operator:  ++x, -x
    ;
 }}}
 
-　　C#的完整语法定义在这个文件中：https://github.com/xuyouchun/april/blob/master/modules/lang_cs/text.src
+　　上述包含了递归定义，即$_expression与$_simple_expression相互嵌套，通用语法分析器需要处理这种嵌套的情况。
+
+　　可以看出，这是一个非常复杂的算法，不仅仅是正则表达式那样简单的模式匹配，也不是一种简单的状态机，当然也是使用了状态机的思想，但还需要处理错踪复杂的的引用和循环引用的情况。另外，如此复杂的定义，难免会出现多种匹配结果，需要决定哪一种匹配结果才是正确的。
+
+　　有一些词法上的语义，也是在语法分析器的环节才得出结论，比如 “<” 在词法分析中只能分析出可能是小于号或左括号，在语法分析中便可根据所定义的模式进一步确认结论。
+
+　　性能也需要尽量高，不过由于这是通用语法分析器，所以性能比专用语法分析器略差一些（相对于go-lang），但考虑到语法分析只是编译过程中的一个环节，所以这种代价还是可以接受的。在Mac Air上进行单核测试，每秒钟可以匹配6万行代码（不包括其它编译环节）。
+
+　　C#的完整语法定义在这个文件中：
+
+　　https://github.com/xuyouchun/april/blob/master/modules/lang_cs/text.src
+
+　　源码地址：
+
+　　https://github.com/xuyouchun/april/blob/master/modules/compile/__analyze_tree.h
+
+　　https://github.com/xuyouchun/april/blob/master/modules/compile/analyze_tree.cpp
+
 ----
 
 **表达式解析器**

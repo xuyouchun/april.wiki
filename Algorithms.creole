@@ -6,6 +6,8 @@
 
 　　**表达式解析器**:　　按照运算符的优先级，将表达式表示成二叉树的形式。
 
+　　**其它算法**：　　　　综述一下April中的算法实现。
+
 ----
 
 **字符串转换为数字**
@@ -123,4 +125,59 @@
 
 　　https://github.com/xuyouchun/april/blob/master/modules/compile/analyze_stack.cpp
 
+----
+
+**其它算法**
+
+　　April中还有若干算法，难以一一展开论述，以下是几个有趣的源码地址：
+
+　　字符串各种编码的转换：
+
+　　https://github.com/xuyouchun/april/blob/master/common/__string.h
+
+　　若干集合类的定义：
+
+　　https://github.com/xuyouchun/april/blob/master/algorithm/__collections.h
+
+　　有关字符串的一些简单算法：
+
+　　https://github.com/xuyouchun/april/blob/master/algorithm/__string.h
+
+　　https://github.com/xuyouchun/april/blob/master/algorithm/string.cpp
+
+　　对线程，并发，同步的封装：
+
+　　https://github.com/xuyouchun/april/blob/master/algorithm/__thread.h
+
+　　Assembly的读写：
+
+　　https://github.com/xuyouchun/april/blob/master/modules/core/__assembly_layout.h
+
+　　https://github.com/xuyouchun/april/blob/master/modules/core/assembly_layout.cpp
+
+　　https://github.com/xuyouchun/april/blob/master/modules/core/assembly_reader.cpp
+
+　　https://github.com/xuyouchun/april/blob/master/modules/core/assembly_writer.cpp
+
+　　语法树的构建：
+
+　　https://github.com/xuyouchun/april/blob/master/modules/compile/__ast.h
+
+　　https://github.com/xuyouchun/april/blob/master/modules/compile/ast.cpp
+
+　　表达式转换为中间语言指令集
+
+　　https://github.com/xuyouchun/april/blob/master/modules/compile/__expression.h
+
+　　https://github.com/xuyouchun/april/blob/master/modules/compile/expression.cpp
+
+　　语句转换为中间语言指令集：（例如把for语句转换为跳转指令）
+
+　　https://github.com/xuyouchun/april/blob/master/modules/compile/__statements.h
+
+　　https://github.com/xuyouchun/april/blob/master/modules/compile/statements.cpp
+
+　　解释运行器
+
+　　https://github.com/xuyouchun/april/blob/master/modules/exec/commands.cpp
 

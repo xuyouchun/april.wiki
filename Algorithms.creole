@@ -23,9 +23,9 @@
     123.456             // Double
     0123                // Octonary
     0xF0                // Hexadecimal
+    0B010101            // Binary
     123e+10             // Scientific notation
 
-    0B010101            // Binary
     10F0H               // Hexadecimal
     123L                // Long integer
     123.456F            // Float

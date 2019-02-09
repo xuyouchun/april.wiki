@@ -34,8 +34,13 @@
 
 　　如果把linq独立出来作为一种新的语言，可以嵌入到其它语言中，那么每种语言都具有了linq查询的能力：
 {{{
+    // C#
     int[] arr = new int[] { 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 }; 
     var items = <`linq from item in arr where item % 2 == 0 select item `>;
+
+    ' VB.NET
+    Dim arr() As Integer = { 0, 1, 2, 3, 4, 5, 5, 6, 7, 8, 9 }
+    Dim items = <`linq from item in arr where item % 2 == 0 select item `>;
 }}}
 
 　　类似的，正则表达式也属于一种语言，各种语言以函数库的形式提供正则表达式的功能。同样也把正则表达式也独立为一种语言，嵌入到其它语言中。

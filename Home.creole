@@ -45,6 +45,7 @@
         }
     };
 
+    [DerivedClass]                              // 特性
     public class MyClass2 : MyClass1
     {
         public MyClass2(int value2) : base(value2 - 1)     // 调用基类构造函数
@@ -52,6 +53,7 @@
             this.Value2 = value2;
         }
 
+        [MyField]                               // 特性
         private int Value2 = 2;
 
         public override int GetValue()          // 虚函数重载

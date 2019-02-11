@@ -92,7 +92,7 @@
             typedef MyDirectory<long> IntLongDirectory;
 
             // 运算符
-            int x = a + b * c;                 // 有优先级的运算符
+            int x = a + b * c;                 // 有运算符优先级的表达式
             int x = a++, y = ++a;              // 自增，自减等一元运算符
             x += 10;                           // 运算并赋值 
             int y = a > b? a : a < b? b : 0;   // ? : 运算符

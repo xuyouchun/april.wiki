@@ -181,6 +181,12 @@
 
 　　https://github.com/xuyouchun/april/blob/master/modules/compile/statements.cpp
 
+　　局部变量，字段布局：
+
+　　https://github.com/xuyouchun/april/blob/master/modules/rt/__layout.h
+
+　　https://github.com/xuyouchun/april/blob/master/modules/rt/layout.cpp
+
 　　解释运行器：
 
 　　https://github.com/xuyouchun/april/blob/master/modules/exec/commands.cpp

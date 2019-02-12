@@ -11,6 +11,8 @@
 
 　　源码导读：https://github.com/xuyouchun/april/wiki/Source-guidance
 
+　　我的简历：https://github.com/xuyouchun/myself/wiki/My-Resume
+
 ----
 
 **开发进度**

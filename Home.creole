@@ -19,6 +19,6 @@
 
 　　您可以先看一下上面的文档。
 
-　　https://github.com/xuyouchun/april/wiki/Progress
+　　开发进度详见：https://github.com/xuyouchun/april/wiki/Progress
 
 

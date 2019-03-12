@@ -1,4 +1,4 @@
-　　出于学习的目的，最近在尝试写一种新的计算机语言：April。
+　　出于学习的目的，近期在尝试写一种新的计算机语言：April。
 
 　　核心算法：https://github.com/xuyouchun/april/wiki/Algorithms
 

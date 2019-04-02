@@ -96,6 +96,14 @@
 
 ----
 
+　　**性能测试**
+
+　　目前仅能解释运行，通过一个累加求和的算法，与Python的性能相对比，是Python的4倍。不过考虑到Python的数据类型为动态类型，它的处理速度必然要慢一些。
+
+　　进行一些与数据类型无关的代码性能测试，比如调用虚函数，能够与Python的性能持平。
+
+----
+
 　　核心算法：https://github.com/xuyouchun/april/wiki/Algorithms
 
 　　源码导读：https://github.com/xuyouchun/april/wiki/Source-guidance

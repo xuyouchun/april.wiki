@@ -81,6 +81,19 @@
             x += 10;                           // 运算并赋值 
             int y = a > b? a : a < b? b : 0;   // ? : 运算符
 
+            // 异常处理
+            try
+            {
+                throw new Exception("An exception");
+            }
+            catch(Exception e)
+            {
+                Console.WriteLine(e);
+            }
+            finally
+            {
+                Console.WriteLine("Finally OK!");
+            }
         }
     };
 

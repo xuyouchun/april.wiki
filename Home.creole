@@ -41,7 +41,5 @@
 
 **开发进度**
 
-　　您可以先看一下上面的文档。
-
 　　详见：https://github.com/xuyouchun/april/wiki/Progress
 

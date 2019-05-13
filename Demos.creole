@@ -10,7 +10,7 @@
 
 ----
 
-　　**通用分析器的模式匹配文法**
+　　**通用语法分析器的模式匹配文法**
 
 　　{{/xuyouchun/myself/raw/master/img/april/0002.jpg}}
 
@@ -33,5 +33,13 @@
 　　https://github.com/xuyouchun/april/blob/master/modules/compile/analyze_tree.cpp
 
 ----
+
+　　**基本语法**
+
+　　{{/xuyouchun/myself/raw/master/img/april/0002.jpg}}
+
+　　类型定义，属性，索引，事件，方法，特性，与C#的实现保持一致。
+
+　　
 
 

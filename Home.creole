@@ -31,7 +31,7 @@
 
 　　从一个 Hello World 开始：
 
-{{/xuyouchun/myself/raw/master/img/april/0001.jpg}}
+　　{{/xuyouchun/myself/raw/master/img/april/0001.jpg}}
 
 　　打印出Hello World的那一刻，实际上已经走过了很长的路。
 

@@ -1,4 +1,4 @@
-　　作为一名编译技术爱好者，近期在尝试写一种新的计算机语言（编译器）。
+　　作为一名编译技术爱好者，近期在尝试写一种新的计算机语言（编译器）：April。
 
 　　核心算法：https://github.com/xuyouchun/april/wiki/Algorithms
 

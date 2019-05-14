@@ -10,17 +10,57 @@
 
 　　和C#的语法尽量保持兼容，但也有一些差异，比如可以用import来导入程序集，用标有[EntryPoint]的静态方法来表示运行入口。
 
-　　源码地址：
+　　**源码地址：**
 
 　　词法分析器：
 
-　　　　https://github.com/xuyouchun/april/blob/master/modules/lang_cs/cs_token_reader.cpp
+　　https://github.com/xuyouchun/april/blob/master/modules/lang_cs/cs_token_reader.cpp
 
 　　语法分析器：
 
-　　　　https://github.com/xuyouchun/april/blob/master/modules/compile/__analyze_tree.h
+　　https://github.com/xuyouchun/april/blob/master/modules/compile/__analyze_tree.h
 
-　　　　https://github.com/xuyouchun/april/blob/master/modules/compile/analyze_tree.cpp
+　　https://github.com/xuyouchun/april/blob/master/modules/compile/analyze_tree.cpp
+
+　　指令集定义：
+
+　　https://github.com/xuyouchun/april/blob/master/modules/core/__xil.h
+
+　　https://github.com/xuyouchun/april/blob/master/modules/core/xil.cpp
+
+　　语句生成伪指令集：（伪指令集是从语句到指令集的过渡）
+
+　　https://github.com/xuyouchun/april/blob/master/modules/compile/__statements.h
+
+　　https://github.com/xuyouchun/april/blob/master/modules/compile/statements.cpp
+
+　　伪指令集生成指令集：
+
+　　https://github.com/xuyouchun/april/blob/master/modules/compile/__xilx.h
+
+　　https://github.com/xuyouchun/april/blob/master/modules/compile/xilx.cpp
+
+　　表达式生成指令集：
+
+　　https://github.com/xuyouchun/april/blob/master/modules/compile/__expression.h
+　　
+　　https://github.com/xuyouchun/april/blob/master/modules/compile/expression.cpp
+
+　　程序集的读写与分析：
+
+　　https://github.com/xuyouchun/april/blob/master/modules/core/__assembly_layout.h
+
+　　https://github.com/xuyouchun/april/blob/master/modules/core/assembly_layout.cpp
+
+　　https://github.com/xuyouchun/april/blob/master/modules/core/assembly_reader.cpp
+
+　　https://github.com/xuyouchun/april/blob/master/modules/core/assembly_writer.cpp
+
+　　解释运行器：
+
+　　https://github.com/xuyouchun/april/blob/master/modules/exec/commands.h
+
+　　https://github.com/xuyouchun/april/blob/master/modules/exec/commands.cpp
 
 ----
 

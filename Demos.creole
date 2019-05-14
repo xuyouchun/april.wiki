@@ -124,6 +124,20 @@
 
 ----
 
+*　**控制语句**
+
+　　{{/xuyouchun/myself/raw/master/img/april/0013.jpg}}
+
+　　实现了C#中所有控制语句，包括for, while, do...while, switch，这些控制语句都是先生成一系列的伪指令集，便于分析与优化，再进一步生成指令集。
+
+　　相关源码：
+
+　　https://github.com/xuyouchun/april/blob/master/modules/compile/__statements.h
+
+　　https://github.com/xuyouchun/april/blob/master/modules/compile/statements.cpp
+
+----
+
 *　**语义分析**
 
 　　{{/xuyouchun/myself/raw/master/img/april/0005.jpg}}

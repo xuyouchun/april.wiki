@@ -116,6 +116,17 @@
 
 　　https://github.com/xuyouchun/april/blob/master/modules/compile/analyze_stack.cpp
 
+----
+
+　　**语义分析**
+
+　　{{/xuyouchun/myself/raw/master/img/april/0005.jpg}}
+
+　　目前语义分析可以去掉一些执行不到的多余代码，检查函数的执行路径，优化一些始终为真或始终为假的判断条件等，为代码的进一步优化做好铺垫。
+
+　　如上图所示：__GetValue中的 a < b 的条件始终为真，return语句一定会执行到，而__GetValue2中的两个静态字段即是不确定的值，所以会报出编译错误：Not all paths return a value。
+
+
 
 
 

@@ -35,7 +35,7 @@
 
 　　打印出Hello World的那一刻，实际上已经走过了很长的路。
 
-　　完整功能演示：https://github.com/xuyouchun/april/wiki/Demos
+　　**完整功能演示：https://github.com/xuyouchun/april/wiki/Demos**
 
 ----
 

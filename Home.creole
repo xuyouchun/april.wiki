@@ -7,6 +7,8 @@
 
 　　核心算法：https://github.com/xuyouchun/april/wiki/Algorithms
 
+　　功能演示：https://github.com/xuyouchun/april/wiki/Demos
+
 　　源码导读：https://github.com/xuyouchun/april/wiki/Source-guidance
 
 　　源码地址：https://github.com/xuyouchun/april
@@ -24,6 +26,16 @@
 　　一种编程语言所蕴含的技术非常丰富，对各种开发能力要求非常高，在开发过程中可以不断推动我去学习和实践，有些看起来简单的技术，只有在真正实践过程中才能深刻理解。
 
 　　世上没有难做的技术，只有难练的基本功。
+
+----
+
+**功能演示**
+
+　　{{/xuyouchun/myself/raw/master/img/april/0001.jpg}}
+
+　　打印出Hello World的那一刻，实际上已经走过了很长的路。
+
+　　完整功能演示：https://github.com/xuyouchun/april/wiki/Demos
 
 ----
 

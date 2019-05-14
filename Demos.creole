@@ -8,6 +8,20 @@
 
 　　打印出Hello World的那一刻，实际上已经走过了很长的路，词法分析器，通用语法分析器，已经开发完成，语义分析器，中间代码生成器，解析执行器已见雏形，然后的就是逐渐扩充其语法。
 
+　　和C#的语法尽量保持兼容，但也有一些差异，比如可以用import来导入程序集，用标有[EntryPoint]的静态方法来表示运行入口。
+
+　　源码地址：
+
+　　词法分析器：
+
+　　　　https://github.com/xuyouchun/april/blob/master/modules/lang_cs/cs_token_reader.cpp
+
+　　语法分析器：
+
+　　　　https://github.com/xuyouchun/april/blob/master/modules/compile/__analyze_tree.h
+
+　　　　https://github.com/xuyouchun/april/blob/master/modules/compile/analyze_tree.cpp
+
 ----
 
 　　**通用语法分析器的模式匹配文法**

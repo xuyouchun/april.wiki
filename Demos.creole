@@ -232,4 +232,12 @@
 
 　　https://github.com/xuyouchun/april/blob/master/modules/rt/layout.cpp
 
+----
 
+*　**项目工程管理**
+
+　　和.NET一样，使用project与solution的概念来管理项目与工程，也是使用XML格式的描述文件来描述一个项目或解决方案。
+
+　　相关源码皆在以下目录：
+
+　　https://github.com/xuyouchun/april/tree/master/modules/april

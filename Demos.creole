@@ -1,6 +1,8 @@
 　　**功能演示**
 
-　　实现一个C#编译器是一个庞大的工程，个人的时间与能力有限，目前只实现了一个可以解释运行的雏形（和Python性能相当），一些重要的模块还没有实现，比如内存回收器，目前正在研究这方面的内容。
+　　实现一个C#编译器是一个庞大的工程，目前只有业余的时间可以用于编码，个人的时间与能力有限，目前只实现了一个可以解释运行的雏形（和Python性能相当），一些重要的模块还没有实现，比如内存回收器，目前正在研究这方面的内容。
+
+　　代码优化的技术也在研究中，借鉴业界成熟的经验，里面的算法相当复杂。
 
 　　编译成机器代码的工作，打算使用业界成熟的编译器后端LLVM，目前还没有开始研究这方面的技术。
 
@@ -191,3 +193,21 @@
 　　相关源码包含在以下文件中，主要是对typedef所定义类型的解析：
 
 　　https://github.com/xuyouchun/april/blob/master/modules/compile/ast_utils.cpp
+
+----
+
+　　**局部变量的布局**
+
+　　{{/xuyouchun/myself/raw/master/img/april/0012.jpg}}
+
+　　由于局部变量使用特征，有的局部变量不会同时使用，它们可以共用栈的空间，如何布局这些局部变量是一个非常有趣的算法。
+
+　　比如上图中，c,d 与 e,f 不会同时使用到，它们可以共占栈空间，g,h 与 i,j 也可以共占栈空间。
+
+　　相关源码：
+
+　　https://github.com/xuyouchun/april/blob/master/modules/rt/__layout.h
+
+　　https://github.com/xuyouchun/april/blob/master/modules/rt/layout.cpp
+
+

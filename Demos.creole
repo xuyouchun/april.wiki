@@ -153,6 +153,8 @@
 　　{{/xuyouchun/myself/raw/master/img/april/0006.jpg}}
 
 　　数组，多维数组的实现。出于性能方面的考虑，数组在创建时的初始化有专门的指令来完成。
+
+　　源码分布在若干位置，通常都带有array字样。
 　　
 ----
 
@@ -171,6 +173,10 @@
 　　{{/xuyouchun/myself/raw/master/img/april/0008.jpg}}
 
 　　实现了异常处理之后，才明白原来C#对异常的处理需要有这么多地方需要考量，包括查找异常处理代码块，查找finally块，还要处理相互嵌套的情况，还有finally中再次抛出异常的情况。
+
+　　异常处理的实现在解释运行器中：
+
+　　https://github.com/xuyouchun/april/blob/master/modules/exec/commands.cpp
 
 ----
 

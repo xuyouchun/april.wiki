@@ -88,7 +88,7 @@
 
 　　在Mac Air上进行单核性能测试，每秒能够达到匹配6万行代码的性能。实际上还可以进行多核并行处理，这个步骤的资源争抢甚微，几乎可以达到N倍的性能提升（N为核数）。
 
-　　C#的完整代码定义：
+　　C#的完整文法定义：
 
 　　https://github.com/xuyouchun/april/blob/master/modules/lang_cs/text.src
 

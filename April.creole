@@ -2,6 +2,8 @@
 
 　　核心算法：https://github.com/xuyouchun/april/wiki/Algorithms
 
+　　功能演示：https://github.com/xuyouchun/april/wiki/Demos
+
 　　源码导读：https://github.com/xuyouchun/april/wiki/Source-guidance
 
 　　源码地址：https://github.com/xuyouchun/april

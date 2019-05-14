@@ -96,10 +96,26 @@
 
 　　**基本语法**
 
-　　{{/xuyouchun/myself/raw/master/img/april/0002.jpg}}
+　　{{/xuyouchun/myself/raw/master/img/april/0003.jpg}}
 
 　　类型定义，属性，索引，事件，方法，特性，与C#的实现保持一致。
 
-　　
+----
+
+　　**表达式分析器**
+
+　　{{/xuyouchun/myself/raw/master/img/april/0004.jpg}}
+
+　　表达式的解析，支持运算符优先级，将表达式解析成为二叉树的形式，该表达式分析器提供了一个算法框架，便于新的语言定义新的运算符。
+
+　　C#中的三元运算符"?:"的解析算法要复杂一些，把它们视为紧密相连的两个二元运算符来处理，依然将其实现在算法框架中了。
+
+　　源码地址：
+
+　　https://github.com/xuyouchun/april/blob/master/modules/compile/__analyze_stack.h
+
+　　https://github.com/xuyouchun/april/blob/master/modules/compile/analyze_stack.cpp
+
+
 
 

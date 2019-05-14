@@ -27,18 +27,6 @@
 
 ----
 
-**功能演示**
-
-　　从一个 Hello World 开始：
-
-　　{{/xuyouchun/myself/raw/master/img/april/0001.jpg}}
-
-　　打印出Hello World的那一刻，实际上已经走过了很长的路。
-
-　　更多功能演示：https://github.com/xuyouchun/april/wiki/Demos
-
-----
-
 **开发进度**
 
 　　详见：https://github.com/xuyouchun/april/wiki/Progress

@@ -92,7 +92,7 @@
 
 　　https://github.com/xuyouchun/april/blob/master/modules/lang_cs/text.src
 
-　　通用语法分析器源码地址：(代码量上万行)
+　　通用语法分析器源码地址：(代码量近万行)
 
 　　https://github.com/xuyouchun/april/blob/master/modules/compile/__analyze_tree.h
 

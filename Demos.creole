@@ -22,6 +22,12 @@
 
 　　https://github.com/xuyouchun/april/blob/master/modules/compile/analyze_tree.cpp
 
+　　语法树的构建：
+
+　　https://github.com/xuyouchun/april/blob/master/modules/compile/__ast.h
+
+　　https://github.com/xuyouchun/april/blob/master/modules/compile/ast.cpp
+
 　　指令集定义：
 
 　　https://github.com/xuyouchun/april/blob/master/modules/core/__xil.h
@@ -43,7 +49,7 @@
 　　表达式生成指令集：
 
 　　https://github.com/xuyouchun/april/blob/master/modules/compile/__expression.h
-　　
+
 　　https://github.com/xuyouchun/april/blob/master/modules/compile/expression.cpp
 
 　　程序集的读写与分析：

@@ -27,6 +27,12 @@
         {
             return this.Value1;                 // 函数返回值
         }
+
+        // 运算符重载
+        public static MyClass1 operator + (MyClass1 obj, int value)
+        {
+            return new MyClass1(obj.Value + value);
+        }
     };
 
     [DerivedClass]                              // 特性

@@ -204,7 +204,7 @@
 
 ----
 
-*　**扩展语法**
+*　**扩展语法 typedef**
 
 　　{{/xuyouchun/myself/raw/master/img/april/0011.jpg}}
 

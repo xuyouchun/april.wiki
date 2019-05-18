@@ -16,6 +16,27 @@
    ./make april.distclean
 }}}
 
+**运行**
+{{{
+April is a tool for managing April source code.
+
+Usage:
+
+        april command [arguments]
+
+The commands are:
+
+        build       compile packages and dependencies
+        run         compile and run April program
+        version     print April version
+
+Use "april help [command]" for more information about a command.
+
+例，运行Solution1：
+bin/april run test/projects/Solution1.solution
+
+}}}
+
 **模块目录**
 {{{
 ├── algorithm                        # 通用算法与数据结构
@@ -23,6 +44,7 @@
 ├── common                           # 基础类型定义，一些基础功能
 ├── external                         # 外部引用代码
 ├── lib                              # 基础工具集
+├── core_lib                         # 基础类库
 ├── modules
 │   ├── april                        # 主程序
 │   ├── compile                      # 代码编译模块，定义编译器，表达式解析器，中间语言生成。

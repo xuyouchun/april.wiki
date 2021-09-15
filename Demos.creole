@@ -218,6 +218,26 @@
 
 ----
 
+*　**变长泛型参数
+
+　　相关源码包含在若干文件中，可以搜索tuple关键字。
+
+　　变长泛型参数解决了Tuple的不定参数问题，参数的类型和个数都是不确定的，在C#中的实现是定义了16个具有不同个数的参数System.Tuple，但对于多于16个参数的Tuple依然不被支持。而April采用System.Tuple<TArgs ...>的方式，支持了任意个数的参数。
+
+　　借助于typedef，可以更好地使用Tuple：typedef System.Tuple<int, long, short> MyTuple1;
+
+----
+
+*　**通用delegate
+
+　　相关源码包含在若干文件中，可以搜索delegate关键字。
+
+　　由于支持了变长泛型参数，delegate的实现可以简化很多，不需要先定义delegate类型，直接使用System.Delegate<TArgs ...>，例如System.Delegate<int, long, long>就是返回值为int, 两个参数为long, long类型的委托。
+
+　　C#的实现中，delegate void Delegate1(int a) 和 delegate void Delegate2(int a)，虽然具有相同的原型，但却是两个不同的委托，后来定义了一组具有不同个数参数的System.Action<...>和System.Func<...>，能够解决类型不通用的问题，但仍有参数个数的限制。在April中使用变长泛型参数来一劳永逸地解决了问题。
+
+　　借助于typedef，可以更好地使用委托：typedef System.Delegate<int, long, long> MyFunc1;
+
 *　**局部变量的布局**
 
 　　{{/xuyouchun/myself/raw/master/img/april/0012.jpg}}

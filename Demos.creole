@@ -220,6 +220,8 @@
 
 *　**变长泛型参数
 
+　　{{/xuyouchun/myself/raw/master/img/april/0013.jpg}}
+
 　　相关源码包含在若干文件中，可以搜索tuple关键字。
 
 　　变长泛型参数解决了Tuple的不定参数问题，参数的类型和个数都是不确定的，在C#中的实现是定义了16个具有不同个数的参数System.Tuple，但对于多于16个参数的Tuple依然不被支持。而April采用System.Tuple<TArgs ...>的方式，支持了任意个数的参数。
@@ -229,6 +231,8 @@
 ----
 
 *　**通用delegate
+
+　　{{/xuyouchun/myself/raw/master/img/april/0014.png}}
 
 　　相关源码包含在若干文件中，可以搜索delegate关键字。
 

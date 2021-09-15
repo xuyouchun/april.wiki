@@ -220,7 +220,7 @@
 
 *　**变长泛型参数
 
-　　{{/xuyouchun/myself/raw/master/img/april/0013.jpg}}
+　　{{/xuyouchun/myself/raw/master/img/april/0014.jpg}}
 
 　　相关源码包含在若干文件中，可以搜索tuple关键字。
 
@@ -232,7 +232,7 @@
 
 *　**通用delegate
 
-　　{{/xuyouchun/myself/raw/master/img/april/0014.png}}
+　　{{/xuyouchun/myself/raw/master/img/april/0015.png}}
 
 　　相关源码包含在若干文件中，可以搜索delegate关键字。
 
